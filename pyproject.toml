@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indonesia-postcode-scraper"
+version = "0.1.0"
+description = "Scrapers for Indonesian postcodes and administrative area reference data."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.12.0",
+    "requests>=2.32.0",
+]
+
+[project.scripts]
+indonesia-postcode-scraper = "indonesia_postcode_scraper.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
